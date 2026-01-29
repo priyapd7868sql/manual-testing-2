@@ -1,0 +1,17 @@
+Difference between waterfall model and agile model:
+WATERFALL MODEL                                                                              AGILE MODEL
+A traditional software development model where each phase is                          A flexible,iterative model where software is developed in small sprints
+completed one by one
+The phases are Requirement analysis,Design,Development,                               It breaks projects into small,manageable cycles or sprints,where a small piece of
+Testing,Deployment and Maintanence.                                                   software is developed,tested or deployed for the feedback before the next iteration begins
+simple and easy to understand                                                          Early delivery of software
+changes are hard after freezing                                                       Requires experienced team
+Eg:Banking systems                                                                    Eg:mobile apps
+
+Diffrence between Scrum and Kanban:
+                            SCRUM                                                                                                   KANBA
+          Approach	        Iterative	                                                                                            Continuous
+         Timeframe          Fixed sprints (1–4 weeks)                                                                            	No sprints
+         Planning	         Sprint planning at start of each sprint	                                                             Planning happens continuously
+          Change           	Changes not allowed during sprint	                                                                     Changes allowed anytime
+           Roles        	Product Owner, Scrum Master, Team	                                                                     No required roles
